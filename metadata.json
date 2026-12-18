@@ -1,0 +1,8 @@
+{
+  "name": "Remix CRYPTO Portal",
+  "description": "Cryptographic Key Exchange Authentication Portal with server-verified admin authentication, AES-256 key generation, and an encrypted file vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-900: #0a1628;
+  --color-navy-800: #0f2236;
+  --color-navy-700: #142d45;
+  --color-ink: #eef3f8;
+  --color-ink-dim: #9fb3c8;
+  --color-teal-glow: #00ffd5;
+  --color-teal-deep: #00bfa5;
+  --color-pink-glow: #ff4ecd;
+  --color-pink-deep: #a93cc7;
+  --color-danger: #ff6b6b;
+  --color-ok: #4ade80;
+  --font-serif: 'Source Serif 4', 'Georgia', serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+  --font-sans: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: radial-gradient(circle at 20% -10%, #16314d 0%, #0a1628 45%, #060c16 100%);
+    background-attachment: fixed;
+    color: #eef3f8;
+    min-height: 100vh;
+  }
+
+  select {
+    color-scheme: dark;
+    background-color: #0f2236;
+    color: #eef3f8;
+  }
+
+  select option,
+  select optgroup {
+    background-color: #0f2236;
+    color: #eef3f8;
+  }
+}
+
+@keyframes iconFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-icon-float {
+  animation: iconFloat 2.2s ease-in-out infinite;
+}
+
+.site-header-bg {
+  background: linear-gradient(180deg, rgba(0, 255, 213, 0.06), transparent);
+}
+
+.btn-teal-gradient {
+  background: linear-gradient(45deg, #00ffd5, #00bfa5);
+}
+
+.btn-pink-gradient {
+  background: linear-gradient(45deg, #ff4ecd, #a93cc7);
+}
+
+.btn-danger-gradient {
+  background: linear-gradient(45deg, #ff6b6b, #c44545);
+}
+
+.dash-card-user {
+  background: linear-gradient(150deg, rgba(0, 255, 213, 0.07), rgba(255, 255, 255, 0.02));
+}
+
+.carousel-bg {
+  background: linear-gradient(120deg, #0c2236, #163654 40%, #072032);
+}
